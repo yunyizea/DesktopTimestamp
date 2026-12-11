@@ -16,3 +16,6 @@ Windows 桌面悬浮时钟，使用 Go 标准库和 Win32 API。
 ```
 
 双击生成的 `DesktopTimestamp.exe` 即可打开悬浮窗。可执行文件可独立运行。
+
+## belike
+<img width="271" height="74" alt="image" src="https://github.com/user-attachments/assets/e8b7e602-0b27-4f75-982c-dba3c54fc6a1" />
